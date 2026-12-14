@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Albertini KEUMENI
 
-💻 Full-Stack Junior Developer  
+💻 Full-Stack Junior Developer  located in Douala, Cameroon
 🚀 Passionate about Django & Web Technologies
 
 ---
@@ -21,9 +21,14 @@
 </p>
 
 ---
+## Currently
+- Learning : Docker, CI/CD, AWS
+- Looking for : a junior full-stack developer position
+---
 
 ## 📊 GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=keumenirichard&show_icons=true&theme=tokyonight)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=keumenirichard&layout=compact&theme=tokyonight)
+
